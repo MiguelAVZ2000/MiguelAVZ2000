@@ -17,17 +17,6 @@ Me dedico a construir software escalable y seguro, integrando mejores prácticas
 
 ---
 
-## Proyectos Destacados
-
-| Proyecto | Descripción | Tecnologías |
-|:---|:---|:---|
-| **[Calmate](https://github.com/MiguelAVZ2000/Calmate)** | E-commerce especializado en té. Arquitectura moderna con carrito persistente, autenticación segura y diseño responsivo optimizado. | Next.js, TypeScript, Supabase, Radix UI |
-| **[Sistema de Inventario](https://github.com/MiguelAVZ2000/App_inventario)** | Aplicación web para la gestión eficiente de inventarios, implementando operaciones CRUD y persistencia de datos local. | JavaScript, HTML5, CSS3, LocalStorage |
-| **[Bootcamp Hacking Ético Web](https://github.com/MiguelAVZ2000/Bootcamp-Hacking-etico)** | Portafolio integral de pruebas de penetración en entornos web, incluyendo detección y explotación de vulnerabilidades (SQLi, XSS) y remediación. | Python, Nmap, Wireshark, Burp Suite |
-| **[Bootcamp Análisis de Datos](https://github.com/MiguelAVZ2000/Bootcamp-Analisis-de-Datos)** | Pipeline completo de inteligencia de negocios: desde la limpieza y transformación de datos hasta la creación de dashboards interactivos. | Python, Pandas, Power BI, SQL |
-| **[Notificador de Precios](https://github.com/MiguelAVZ2000/notificador-precios)** | Sistema automatizado de monitoreo de precios en plataformas e-commerce, diseñado para alertas en tiempo real y análisis de tendencias. | Python, Selenium, Automation |
-
----
 
 ## Competencias Técnicas
 
