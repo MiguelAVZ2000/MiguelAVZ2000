@@ -5,17 +5,6 @@ Ingeniero Informático con un enfoque integral en el desarrollo de soluciones te
 
 ---
 
-## Perfil Profesional
-
-Me dedico a construir software escalable y seguro, integrando mejores prácticas de desarrollo con una visión analítica. Mi experiencia abarca desde la creación de aplicaciones web modernas hasta la implementación de medidas de seguridad y el análisis estratégico de datos.
-
-**Áreas de Enfoque:**
-*   **Desarrollo Full Stack:** Diseño, implementación y despliegue de aplicaciones web utilizando tecnologías modernas (React, Next.js, Node.js).
-*   **Ciberseguridad:** Aplicación de principios de seguridad desde el diseño (Security by Design), análisis de vulnerabilidades y hacking ético.
-*   **Análisis de Datos:** Transformación de datos en valor mediante pipelines ETL y visualizaciones estratégicas.
-*   **Soporte TI:** Mantenimiento de infraestructura, administración de sistemas Linux y resolución eficiente de incidencias técnicas.
-
----
 
 
 ## Competencias Técnicas
